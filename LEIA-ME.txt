@@ -1,0 +1,17 @@
+LAUDO DE IDENTIFICACAO VEICULAR - COMO USAR
+
+NO COMPUTADOR (Windows)
+1. Extraia TODA a pasta do ZIP (nao abra de dentro do ZIP).
+2. Clique duas vezes em "abrir-no-chrome.bat". O laudo abre no Chrome.
+   Se o Windows avisar sobre arquivo desconhecido, escolha "Mais informacoes" e "Executar assim mesmo".
+
+NO CELULAR (vira um app na tela inicial)
+O celular precisa abrir o app por um endereco seguro (https). Para isso:
+1. Coloque estes arquivos em um site gratuito (por exemplo GitHub Pages ou Netlify).
+2. Abra o endereco no Chrome (Android) ou no Safari (iPhone).
+3. Menu do navegador > "Adicionar a tela inicial" (ou "Instalar app").
+4. Pronto: o icone "Laudo Detran" abre o laudo em tela cheia, como um app, com camera e galeria.
+
+OBSERVACOES
+- A leitura de texto das fotos (OCR) baixa o leitor na primeira vez e precisa de internet.
+- Fotos e textos ficam salvos no proprio aparelho/navegador.
